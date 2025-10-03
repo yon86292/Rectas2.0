@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Culinario</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <nav>
+  <h1 class="logo">🍴Blog Culinario</h1>
+  <div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <ul id="menu">
+    <li><a href="#recetas">Recetas</a></li>
+    <li><a href="#categorias">Categorías</a></li>
+    <li><a href="#sobremi">Sobre mí</a></li>
+    <li><a href="#newsletter">Newsletter</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+    <button class="modo-btn" id="modo-btn">🌙</button>
+  </ul>
+</nav>
+
+  <header class="hero">
+  <div class="hero-content">
+    <h2>Bienvenido a mi Blog Culinario</h2>
+    <p>Descubre recetas fáciles y deliciosas con un toque casero</p>
+    <a href="#recetas" class="btn">Ver Recetas</a>
+  </div>
+</header>
+
+  <main>
+    <section id="recetas">
+      <h2>Recetas Destacadas</h2>
+      <div class="tarjetas">
+        <article class="tarjeta destacada">
+  <div class="etiqueta-destacada">
+    <i class="fa-solid fa-star"></i></i> Receta Destacada
+  </div>
+  <img src="Pay de limon.jpg" alt="Pay de limón con galleta">
+  <h3>Pay de Limón</h3>
+  <p>Un postre fresco y delicioso para toda ocasión.</p>
+  <a href="receta-paydelimon.html" class="btn">Ver Receta</a>
+</article>
+
+        <article class="tarjeta">
+          <img src="Enchiladas.jpg" alt="Enchiladas verdes con crema y queso">
+          <h3>Enchiladas Verdes</h3>
+          <p>Un clásico mexicano lleno de sabor y tradición.</p>
+          <a href="receta-enchiladasverdes.html" class="btn">Ver Receta</a>
+        </article>
+
+        <article class="tarjeta">
+          <img src="Pollo.jpg" alt="Pollo a la brasa servido con papas">
+          <h3>Pollo a la Brasa</h3>
+          <p>Perfecto para compartir en familia y sorprender a todos.</p>
+          <a href="receta-polloalabraza.html" class="btn">Ver Receta</a>
+        </article>
+      </div>
+    </section>
+    <section id="categorias">
+      <h2>Categorías</h2>
+      <div class="categorias">
+        <div class="categoria">
+          <i class="fas fa-utensils"></i>
+          <h3>Platillos Mexicanos</h3>
+          <p>1 recetas</p>
+        </div>
+        <div class="categoria">
+          <i class="fas fa-birthday-cake"></i>
+          <h3>Postres</h3>
+          <p>1 recetas</p>
+        </div>
+        <div class="categoria">
+          <i class="fas fa-drumstick-bite"></i>
+          <h3>Plato Principal</h3>
+          <p>2 recetas</p>
+        </div>
+        <div class="categoria">
+          <i class="fas fa-glass-martini-alt"></i>
+          <h3>Carnes</h3>
+          <p>1 recetas</p>
+        </div>
+      </div>
+    </section>
+    <section id="sobremi">
+      <h2>Sobre mí</h2>
+      <img src="yair.jpg" alt="Foto del autor del blog" class="perfil">
+      <p>Hola, soy <strong>Geovanni Vargas Sánchez</strong>.Que busca dar a conocer algunas recetas y compartir un poco por el gusto de la comida.</p>
+      <div class="redes">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </section>
+    <section id="newsletter">
+      <h2>Suscríbete</h2>
+      <p>Recibe nuevas recetas en tu correo electrónico</p>
+      <form>
+        <input type="email" placeholder="Tu correo" required>
+        <button type="submit">Suscribirme</button>
+      </form>
+    </section>
+  </main>
+  <footer id="contacto">
+  <p>&copy; 2025 Blog Culinario - Geovanni Vargas Sánchez</p>
+  <p>Conéctate conmigo:</p>
+  <div class="contacto-redes">
+    <a href="https://www.facebook.com/profile.php?id=100095377211053" target="_blank">
+      <i class="fab fa-facebook"></i> Facebook
+    </a>
+    <a href="https://wa.me/5210000000000" target="_blank">
+      <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+    <a href="https://www.instagram.com/helo080622" target="_blank">
+      <i class="fab fa-instagram"></i> Instagram
+    </a>
+  </div>
+</footer>
+
+  <script>
+  const toggle = document.getElementById("menu-toggle");
+  const menu = document.getElementById("menu");
+
+  toggle.addEventListener("click", () => {
+    menu.classList.toggle("show");
+    toggle.classList.toggle("active");
+  });
+</script>
+<script>
+  const modoBtn = document.getElementById('modo-btn');
+  const body = document.body;
+
+  modoBtn.addEventListener('click', () => {
+    body.classList.toggle('claro');
+    if(body.classList.contains('claro')){
+      modoBtn.textContent = '☀️'; 
+    } else {
+      modoBtn.textContent = '🌙'; 
+    }
+  });
+</script>
+<script>
+const hero = document.querySelector('.hero');
+
+window.addEventListener('scroll', () => {
+  const scrollY = window.scrollY;
+  const scale = 1 + Math.min(scrollY / 1000, 0.3); 
+  hero.style.transform = `scale(${scale})`;
+});
+</script>
+
+
+
+</body>
+</html>

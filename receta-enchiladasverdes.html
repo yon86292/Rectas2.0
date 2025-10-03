@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Enchi.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>Receta: Enchiladas Verdes</title>
+</head>
+<body>
+  <nav>
+    <h1 class="logo">Blog Culinario</h1>
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <ul id="menu">
+      <li><a href="index.html#recetas">Recetas</a></li>
+      <li><a href="index.html#categorias">Categorías</a></li>
+      <li><a href="index.html#sobremi">Sobre mí</a></li>
+      <li><a href="index.html#newsletter">Newsletter</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+      <button class="modo-btn" id="modo-btn">🌙</button>
+    </ul>
+  </nav>
+  <header>
+    <h1>Enchiladas Verdes</h1>
+  </header>
+
+  <main>
+    <img src="Enchiladas.jpg" alt="Plato de enchiladas verdes con crema y queso" height="263px" width="198px">
+    <section>
+      <h2>Ingredientes</h2>
+      <ul>
+        <li>12 tortillas de maíz</li>
+        <li>2 pechugas de pollo deshebradas</li>
+        <li>Algunos tomates verdes</li>
+        <li>2 chiles serranos</li>
+        <li>1 diente de ajo</li>
+        <li>½ cebolla</li>
+        <li>Crema, queso y cilantro</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Preparación</h2>
+      <ol>
+        <li>Hierve tomates, chiles, ajo y cebolla; licúa con sal.</li>
+        <li>Dora ligeramente las tortillas en aceite.</li>
+        <li>Rellena con pollo, enrolla y baña con la salsa verde caliente.</li>
+        <li>Decora con crema, queso y cilantro.</li>
+      </ol>
+    </section>
+  </main>
+  <footer id="contacto">
+  <p>&copy; 2025 Blog Culinario - Geovanni Vargas Sánchez</p>
+  <p>Conéctate conmigo:</p>
+  <div class="contacto-redes">
+    <a href="https://www.facebook.com/profile.php?id=100095377211053" target="_blank">
+      <i class="fab fa-facebook"></i> Facebook
+    </a>
+    <a href="https://wa.me/5210000000000" target="_blank">
+      <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+    <a href="https://www.instagram.com/helo080622" target="_blank">
+      <i class="fab fa-instagram"></i> Instagram
+    </a>
+  </div>
+</footer>
+  <script>
+    const toggle = document.getElementById("menu-toggle");
+    const menu = document.getElementById("menu");
+
+    toggle.addEventListener("click", () => {
+      menu.classList.toggle("show");
+      toggle.classList.toggle("active");
+    });
+
+    const modoBtn = document.getElementById('modo-btn');
+    const body = document.body;
+
+    modoBtn.addEventListener('click', () => {
+      body.classList.toggle('claro');
+      if(body.classList.contains('claro')){
+        modoBtn.textContent = '☀️'; 
+      } else {
+        modoBtn.textContent = '🌙'; 
+      }
+    });
+  </script>
+
+</body>
+</html>

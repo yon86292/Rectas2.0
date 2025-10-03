@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="pay.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>Receta: Pay de Limón</title>
+</head>
+<body>
+  <nav>
+    <h1 class="logo">Blog Culinario</h1>
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <ul id="menu">
+      <li><a href="index.html#recetas">Recetas</a></li>
+      <li><a href="index.html#categorias">Categorías</a></li>
+      <li><a href="index.html#sobremi">Sobre mí</a></li>
+      <li><a href="index.html#newsletter">Newsletter</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+      <button class="modo-btn" id="modo-btn">🌙</button>
+    </ul>
+  </nav>
+  <header>
+    <h1>Pay de Limón</h1>
+  </header>
+
+  <main>
+    <img src="Pay de limon.jpg" alt="Rebanada de pay de limón con galleta" height="263px" width="198px">
+    <section>
+      <h2>Ingredientes</h2>
+      <ul>
+        <li>1 lata de leche condensada</li>
+        <li>1 lata de leche evaporada</li>
+        <li>Media taza de jugo de limón</li>
+        <li>1 paquete de galletas María</li>
+        <li>1 barra de mantequilla derretida</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Preparación</h2>
+      <ol>
+        <li>Tritura las galletas y mezcla con mantequilla para formar la base.</li>
+        <li>Licúa la leche condensada, evaporada y jugo de limón.</li>
+        <li>Vierte la mezcla sobre la base de galleta.</li>
+        <li>Refrigera por 2 horas antes de servir.</li>
+      </ol>
+    </section>
+  </main>
+  <footer id="contacto">
+  <p>&copy; 2025 Blog Culinario - Geovanni Vargas Sánchez</p>
+  <p>Conéctate conmigo:</p>
+  <div class="contacto-redes">
+    <a href="https://www.facebook.com/profile.php?id=100095377211053" target="_blank">
+      <i class="fab fa-facebook"></i> Facebook
+    </a>
+    <a href="https://wa.me/5210000000000" target="_blank">
+      <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+    <a href="https://www.instagram.com/helo080622" target="_blank">
+      <i class="fab fa-instagram"></i> Instagram
+    </a>
+  </div>
+</footer>
+  <script>
+    const toggle = document.getElementById("menu-toggle");
+    const menu = document.getElementById("menu");
+
+    toggle.addEventListener("click", () => {
+      menu.classList.toggle("show");
+      toggle.classList.toggle("active");
+    });
+  </script>
+  <script>
+    const modoBtn = document.getElementById('modo-btn');
+    const body = document.body;
+
+    modoBtn.addEventListener('click', () => {
+      body.classList.toggle('claro');
+      if(body.classList.contains('claro')){
+        modoBtn.textContent = '☀️'; 
+      } else {
+        modoBtn.textContent = '🌙'; 
+      }
+    });
+  </script>
+</body>
+</html>
